@@ -207,13 +207,3 @@ This project is licensed under the MIT License. See the LICENSE file for details
 Built with FastAPI, Streamlit, Hugging Face, and PostgreSQL. Thanks to these amazing open-source communities for making this project possible.
 
 ---
-
-## Contact
-
-**Repository**: https://github.com/yourusername/smartfin-ai
-
-**Issues**: Use GitHub Issues for bug reports and feature requests
-
----
-
-SmartFin AI - Making financial planning accessible through AI-powered guidance.
