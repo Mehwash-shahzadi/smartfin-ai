@@ -1,0 +1,15 @@
+llm-service/.env
+llm-service/.venv/
+__pycache__/
+
+db-service/.env
+db-service/.venv/
+__pycache__/
+
+gateway/.env
+gateway/.venv/
+
+frontend/.env
+.streamlit/secrets.toml
+venv/
+.env
